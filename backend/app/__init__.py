@@ -1,0 +1,1 @@
+"""Grid Operations Event Console application."""

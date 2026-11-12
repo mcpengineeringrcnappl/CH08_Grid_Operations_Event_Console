@@ -1,0 +1,42 @@
+{
+  "chapter": 8,
+  "status": "passed",
+  "selected_paths": [
+    "/project/backend/tests"
+  ],
+  "scope": "Deterministic chapter contracts and negative cases; no model-quality or production claim",
+  "source_sha256": {
+    "backend/app/__init__.py": "9c1c40cb4d6e7374b6bebaacf0a7262604ad439819a82c2dcc95eeaacf6e5251",
+    "backend/app/grid_agent.py": "fceacf85c5321028b7f5476be24046b74040d6df1c80080b00efe8baeb2b5c9d",
+    "backend/app/grid_api.py": "efbe5dd21b3f516529d30738fe548e3f449cae3b1e44cb613ddb94db8f35296e",
+    "backend/app/grid_domain.py": "e516135d539e431e8ae398bb365a6ca5b214b1232734422afee3f89f2cf820d0",
+    "backend/app/grid_mcp.py": "cd128706c19156fafdce06638245e758f60d65d9914ea1ff19e202e0d4bd48e0",
+    "backend/app/grid_models.py": "1c462235b76a2533740383b051f839dfd5099ffb2375e9afca0a82f01a448800",
+    "backend/app/grid_protocol.py": "f01930efe46e33c0c4b888e77a6a925b66b2eb94025c692499368a741a8a6871",
+    "backend/app/grid_store.py": "d2ae4593171dc7f86ac1cd469ad0f563e4c1b45a71344d2de68882e7bde65d26",
+    "backend/app/grid_telemetry.py": "4563df87276f82d3f1259e2f1758d74fa4f93d1d11f82ef4a631d829507588ce",
+    "backend/app/grid_transport.py": "1515b8ae73265b6e27d0306e02f3e2d00a26fd946bf5f4405190ffff5d2b277d",
+    "backend/tests/test_grid_domain.py": "ee0a919c87074a61783237caad0d9a71db72ba073c79b6eba60ba5d9ca855c69",
+    "backend/tests/test_grid_protocol.py": "7090f3635d97982607002af84f2c4cc99ebca082e5b648b5f99d875616867fae",
+    "backend/tests/test_grid_store.py": "f672fb5a2944eb8f1503b47d81c3c12913dee8e33b2edae85c348280f003d651",
+    "backend/tests/test_streamable_http.py": "406aa1d6caccbe8ea127f51b03ac11043ca248baea8a425cb1b7ce5076e0f28b"
+  },
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "asyncio_default_fixture_loop_scope=function",
+    "--junitxml=/tmp/learner-results.xml",
+    "/project/backend/tests"
+  ],
+  "exit_code": 0,
+  "tests": 10,
+  "skipped": 0,
+  "failures": [],
+  "next_step": "Explain the invariants and complete the independent exercise.",
+  "seconds": 3.213
+}
